@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System</title>
+    <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+</head>
+
+<body>
+    <a-scene>
+        <a-sky src="images/space.jpg"></a-sky>
+        <a-sphere radius="3" position="-3 1.3 -30" src="images/sun.jpg"
+            animation="property: rotation; to:0 360 0; loop:true; dur:10000">
+            <a-sphere radius="" position="5 0 0" src="images/mercury.jpg"
+                animation="property: rotation; to:0 270 0; loop:true; dur:10000"></a-sphere>
+            <a-sphere radius="" position="8 0 0" src="images/venus.jpg"
+                animation="property: rotation; to:0 360 0; loop:true; dur:10000"></a-sphere>
+            <a-sphere radius="" position="11 0 0" src="images/earth.jpg"
+                animation="property: rotation; to:0 360 0; loop:true; dur:10000"></a-sphere>
+            <a-sphere radius="" position="14 0 0" src="images/mars.jpg"
+                animation="property: rotation; to:0 360 0; loop:true; dur:10000"></a-sphere>
+            <a-sphere radius="" position="17 0 0" src="images/jupiter.jpg"
+                animation="property: rotation; to:0 360 0; loop:true; dur:10000"></a-sphere>
+            <a-sphere radius="" position="20 0 0" src="images/saturn.jpg"
+                animation="property: rotation; to:0 360 0; loop:true; dur:10000"></a-sphere>
+            <a-sphere radius="" position="23 0 0" src="images/venus.jpg"
+                animation="property: rotation; to:0 360 0; loop:true; dur:10000"></a-sphere>
+            <a-sphere radius="" position="26 0 0" src="images/uranus.jpg"
+                animation="property: rotation; to:0 360 0; loop:true; dur:10000"></a-sphere>
+        </a-sphere>
+
+    </a-scene>
+</body>
+
+</html>
